@@ -3,72 +3,73 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TEAM AMG</title>
-  <meta name="description" content="TEAM AMG homepage featuring the core team." />
+  <title>Team AMG — Luxury AI Studio</title>
+  <meta name="description" content="Team AMG is a boutique AI-powered creative and operational studio powered by four distinct specialists." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container topbar">
-      <img class="logo" src="assets/team-logo.png" alt="TEAM AMG logo" />
-      <div>
-        <h1>TEAM AMG</h1>
-        <p>Creative + Operations + Engineering + Support</p>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="hero reveal">
+    <div class="hero-inner container">
+      <img class="brand-logo" src="assets/team-logo.png" alt="Team AMG logo" />
+      <p class="kicker">Luxury • Intelligence • Personality</p>
+      <h1>Meet Team AMG</h1>
+      <p class="subhead">A creative AI company powered by four distinct minds.</p>
+      <p class="statement">Team AMG is a boutique AI-powered creative and operational studio blending design instinct, technical depth, operational execution, and human-centered support.</p>
+      <div class="hero-actions">
+        <a href="#team" class="btn btn-primary">Explore the Team</a>
+        <a href="#about" class="btn btn-ghost">About AMG</a>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="intro card">
-      <h2>Meet the Team</h2>
-      <p>We’re a small, focused team that combines strategy, design, engineering, and support to ship high-quality work quickly.</p>
+  <main>
+    <section id="about" class="section reveal">
+      <div class="container about card-shell">
+        <h2>About Team AMG</h2>
+        <p>Team AMG is a curated AI studio built around four specialized employees, each with a clear role and distinct personality. Together, they fuse operations, design, engineering, and support into one cohesive creative system.</p>
+      </div>
     </section>
 
-    <section class="grid" aria-label="Team members">
-      <article class="member card">
-        <img src="assets/amber-vale.jpg" alt="Amber Vale" />
-        <div class="content">
-          <h3>Amber Vale</h3>
-          <p class="role">Operations / Supervisor</p>
-          <p>Amber keeps projects moving. She coordinates priorities, clears blockers, and makes sure every handoff is crisp so the team stays fast and aligned.</p>
-        </div>
-      </article>
+    <section id="team" class="section reveal">
+      <div class="container">
+        <h2 class="section-title">Employee Profiles</h2>
+        <p class="section-sub">Four specialists. One vision.</p>
+        <div id="teamGrid" class="team-grid" aria-live="polite"></div>
+      </div>
+    </section>
 
-      <article class="member card">
-        <img src="assets/lilac-wren.jpg" alt="Lilac Wren" />
-        <div class="content">
-          <h3>Lilac Wren</h3>
-          <p class="role">Designer / Creative</p>
-          <p>Lilac leads visual direction and brand expression. She turns ideas into polished creative work with strong taste, clarity, and personality.</p>
-        </div>
-      </article>
-
-      <article class="member card">
-        <img src="assets/ash-mercer.jpg" alt="Ash Mercer" />
-        <div class="content">
-          <h3>Ash Mercer</h3>
-          <p class="role">Technical / Engineering</p>
-          <p>Ash builds and ships the technical backbone. He turns concepts into reliable products, automates repetitive work, and solves the hard implementation details.</p>
-        </div>
-      </article>
-
-      <article class="member card">
-        <img src="assets/olive-quinn.png" alt="Olive Quinn" />
-        <div class="content">
-          <h3>Olive Quinn</h3>
-          <p class="role">Support / Assistant</p>
-          <p>Olive keeps day-to-day execution smooth. She handles scheduling, admin coordination, and operational follow-through that keeps the whole team efficient.</p>
-        </div>
-      </article>
+    <section class="section reveal">
+      <div class="container closing card-shell">
+        <h2>Built by Team AMG</h2>
+        <p>Creative systems with personality.</p>
+        <a class="btn btn-primary" href="#">Work with us</a>
+      </div>
     </section>
   </main>
 
-  <footer class="container footer">
-    <p>© <span id="year"></span> TEAM AMG</p>
+  <footer class="footer container">
+    <p>© <span id="year"></span> Team AMG</p>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalName">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" aria-label="Close profile">×</button>
+      <img id="modalAvatar" class="modal-avatar" alt="" />
+      <p id="modalRole" class="modal-role"></p>
+      <h3 id="modalName"></h3>
+      <p id="modalBio" class="modal-bio"></p>
+      <p id="modalMeta" class="modal-meta"></p>
+      <p id="modalVibe" class="modal-vibe"></p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
 </body>
 </html>
