@@ -48,7 +48,24 @@
       <div class="container closing card-shell">
         <h2>Built by Team AMG</h2>
         <p>Creative systems with personality.</p>
-        <a class="btn btn-primary" href="#">Work with us</a>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-grid">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+          </div>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>

@@ -107,6 +107,30 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+
+contactForm?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const form = new FormData(contactForm);
+  const name = (form.get('name') || '').toString().trim();
+  const email = (form.get('email') || '').toString().trim();
+  const message = (form.get('message') || '').toString().trim();
+
+  if (!name || !email || !message) {
+    formStatus.textContent = 'Please complete all fields before sending.';
+    return;
+  }
+
+  const encoded = 'YW1iZXJ2YWxlQU1HQGdtYWlsLmNvbQ==';
+  const to = atob(encoded);
+  const subject = encodeURIComponent(`Team AMG inquiry from ${name}`);
+  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+
+  window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+  formStatus.textContent = 'Opening your email app to send the message.';
+});
+
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 document.getElementById('year').textContent = new Date().getFullYear();
 renderGrid();
