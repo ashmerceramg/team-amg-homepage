@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TEAM AMG</title>
+  <meta name="description" content="TEAM AMG homepage featuring the core team." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <img class="logo" src="assets/team-logo.png" alt="TEAM AMG logo" />
+      <div>
+        <h1>TEAM AMG</h1>
+        <p>Creative + Operations + Engineering + Support</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro card">
+      <h2>Meet the Team</h2>
+      <p>We’re a small, focused team that combines strategy, design, engineering, and support to ship high-quality work quickly.</p>
+    </section>
+
+    <section class="grid" aria-label="Team members">
+      <article class="member card">
+        <img src="assets/amber-vale.jpg" alt="Amber Vale" />
+        <div class="content">
+          <h3>Amber Vale</h3>
+          <p class="role">Operations / Supervisor</p>
+          <p>Amber keeps projects moving. She coordinates priorities, clears blockers, and makes sure every handoff is crisp so the team stays fast and aligned.</p>
+        </div>
+      </article>
+
+      <article class="member card">
+        <img src="assets/lilac-wren.jpg" alt="Lilac Wren" />
+        <div class="content">
+          <h3>Lilac Wren</h3>
+          <p class="role">Designer / Creative</p>
+          <p>Lilac leads visual direction and brand expression. She turns ideas into polished creative work with strong taste, clarity, and personality.</p>
+        </div>
+      </article>
+
+      <article class="member card">
+        <img src="assets/ash-mercer.jpg" alt="Ash Mercer" />
+        <div class="content">
+          <h3>Ash Mercer</h3>
+          <p class="role">Technical / Engineering</p>
+          <p>Ash builds and ships the technical backbone. He turns concepts into reliable products, automates repetitive work, and solves the hard implementation details.</p>
+        </div>
+      </article>
+
+      <article class="member card">
+        <img src="assets/olive-quinn.png" alt="Olive Quinn" />
+        <div class="content">
+          <h3>Olive Quinn</h3>
+          <p class="role">Support / Assistant</p>
+          <p>Olive keeps day-to-day execution smooth. She handles scheduling, admin coordination, and operational follow-through that keeps the whole team efficient.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> TEAM AMG</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
